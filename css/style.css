@@ -1,0 +1,11 @@
+body{
+background:#f7f7f7;
+}
+
+.card{
+border-radius:15px;
+}
+
+#result{
+font-size:18px;
+}
